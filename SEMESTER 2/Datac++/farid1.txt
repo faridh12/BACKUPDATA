@@ -1,0 +1,15 @@
+============================
+Daftar Barang yang Tersedia 
+============================
+Barang 1: sabun
+Harga: 4500
+Kategori: kamar mandi
+----------------------------
+Barang 2: beras
+Harga: 8000
+Kategori: dapur
+----------------------------
+Barang 3: keyboard
+Harga: 90000
+Kategori: mesin
+----------------------------

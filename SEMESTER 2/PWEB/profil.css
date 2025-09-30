@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Courier New', Courier, monospace;
+    line-height: 1.6;
+    color: bisque;
+    background-color: rgb(43, 43, 68);
+}
+
+header {
+    background-color: aliceblue;
+    color: black;
+    padding: 7px;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li{
+    margin: 0 1 rem;
+}
+li {
+    margin-right: -78%;
+    margin-top: -3%;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+    width: 80px;
+    height: 25px;
+    border: 2px black;
+    padding: 7px;
+    margin: 20px;
+    top:50%;
+    left:50%;
+    padding-top: 10px;
+    border-radius: 10px;
+    background-color: rgb(21, 21, 78);
+}
+nav ul li a:hover {
+    background-color: bisque;
+    color: black;
+}
+header h1 {
+    margin-bottom: 0.5rem;
+}
+main {
+    border: 2px black;
+    list-style-type: none;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px;
+    color: black;
+    background-color: bisque;
+    border-color: white;
+    width: 380px;
+    height: 470px;
+    position: absolute;
+    padding-top: 10px;
+    transform: translate(-50%, -50%);
+    box-shadow: rgba(228, 249, 250, 0.951) 0px 22px 70px 4px;
+    left: 15%;
+    top: 45%;
+    text-align: center;
+   
+
+}
+.Profil {
+    width: 200px; 
+    height: 230px;
+    border-radius: 15px;
+    text-align: center;
+
+}
+
+.home{
+    border: 2px;
+    list-style-type: none;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px;
+    color: white;
+    border-color: beige;
+    width: 900px;
+    height: 290px;
+    position: absolute;
+    padding-top: 10px;
+    text-align: center;
+    top: 20%;
+    right: 5%;
+    background-color: rgb(9, 121, 173);
+    box-shadow: rgba(228, 249, 250, 0.951) 0px 8px 50px 4px;
+}
+.pp {
+    text-align: left ;
+    
+}
+footer {
+    background-color: aliceblue;
+    color: black;
+    padding: 1rem;
+    text-align: center;
+    margin-top: 70rem;
+}
+.about {
+    border: 2px;
+    list-style-type: none;
+    border-radius: 10px;
+    padding: 20x;
+    color: rgb(35, 6, 6);
+    background-color: beige;
+    padding-top: 10px;
+    width: 700px ;
+    height: 250px ;
+    text-align: center;
+    top: 25%;
+    right: 10%;
+    position: absolute;
+    margin-top: 10px;
+    box-shadow: rgb(9, 121, 173) 10px 20px 20px 15px;
+
+}
+h2 {
+    text-align: center;
+}
+
+.about1 {
+    border: 2px black;
+    list-style-type: none;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px;
+    color: aqua;
+    background-color: rgb(43, 43, 68);
+    border-color: white;
+    width: 380px;
+    height: 200px;
+    position: absolute;
+    padding-top: 10px;
+    transform: translate(-50%, -50%);
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    left: 46%;
+    top: 85%;
+    text-align: center;
+    box-shadow: rgb(33, 65, 121) 0px 1px 6px 8px, rgb(33, 65, 121) 6px 1px 10px 6px;
+    cursor: pointer;
+}
+.about1:hover{
+    background-color: beige;
+    color: black;
+}
+
+.skil1 {
+    border: 2px black;
+    list-style-type: none;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px;
+    color: aqua;
+    background-color: rgb(43, 43, 68);
+    border-color: white;
+    width: 380px;
+    height: 200px;
+    position: absolute;
+    padding-top: 10px;
+    transform: translate(-50%, -50%);
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    left: 80%;
+    top: 85%;
+    text-align: center;
+    box-shadow: rgb(33, 65, 121) 0px 1px 6px 8px, rgb(33, 65, 121) 6px 1px 10px 6px;
+    cursor: pointer;
+}
+.skil1:hover{
+    background-color: beige;
+    color: black;
+}
+.projek1 {
+    border: 2px black;
+    list-style-type: none;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px;
+    color: aqua;
+    background-color: rgb(43, 43, 68);
+    border-color: white;
+    width: 380px;
+    height: 200px;
+    position: absolute;
+    padding-top: 10px;
+    transform: translate(-50%, -50%);
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    left: 63%;
+    top: 120%;
+    text-align: center;
+    box-shadow: rgb(33, 65, 121) 0px 1px 6px 8px, rgb(33, 65, 121) 6px 1px 10px 6px;
+    cursor: pointer;
+}
+.projek1:hover{
+    background-color: beige;
+    color: black;
+}
+
+.foto {
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    margin-top: -4%;
+}
+.nam {
+    
+    margin-top: 0%;
+}
+
+.skil {
+    border: 2px;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 10px;
+    color: bisque;
+    background-color: rgb(43, 43, 68);
+    border-color: blue;
+    width: 950px;
+    height: 150px;
+    position: absolute;
+    right: 4%;
+    top: 28%;
+    display: flex;
+    justify-content: center;
+    box-shadow: rgb(33, 65, 121) 0px 1px 6px 8px, rgb(33, 65, 121) 6px 1px 10px 6px;
+    
+    
+    
+
+}
+.skil2{
+    
+    display: flex;
+    list-style: none;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+    margin-top: 3%;
+    margin-left: 10%;
+    position: absolute;
+    right: 15%;
+    
+    
+
+}
+.skl {
+    border: 2px;
+    border-color: blue;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    text-decoration: none;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 180px;
+    height: 50px;
+    color: rgb(14, 17, 19);
+    right: 10%;
+    margin-top: -3%;
+    
+    
+    
+    
+}
+.pro{
+    border: 2px;
+    list-style-type: none;
+    border-radius: 10px;
+    padding: 20x;
+    color: white;
+    background-color: rgb(43, 43, 68);
+    padding-top: 10px;
+    width: 700px ;
+    height: 600x ;
+    text-align: center;
+    top: 25%;
+    right: 10%;
+    position: absolute;
+    margin-top: 10px;
+    box-shadow: rgb(33, 65, 121) 0px 1px 6px 8px, rgb(33, 65, 121) 6px 1px 10px 6px;
+
+}

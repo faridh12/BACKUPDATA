@@ -1,0 +1,14 @@
+-binary search
+     ada di fitur user no 3 untuk melihat resi , cekResibinary();
+
+- linary search
+     ada di fitur user no 2 untuk melihat status pengiriman , cekstatus();
+     ada di fitur admin no 3 untuk memilih akun yang akan di edit status nya  , editstus();
+
+-sorting
+     Ada di fitur admin no 1 untuk menampilkan wilayah tujuan pengiriman yang tersedia dengan nama fungsi , bubblesortwila();
+     Ada di fitur user no 1 untuk menampilkan wilayah dan harga tujuan kirim dengan sorting harga dari terkecil  ,liatwilayah();
+     Ada di fitur admin no 5 untuk menampilkan riwayat data pengirim,sortingpengiriman();   di dalam nya ada menu pilihan 
+         1. urutkan berdasarkan resi  sortbyresi();
+         2. urutkan berdasarkan tujuan  sortbytujuan();
+         3. urutkan berdasarkan total harga  sortbytotal();

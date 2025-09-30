@@ -1,0 +1,14 @@
+
+
+======DATA PASIEN=======
+Nama pasien :nikma
+Kamar pasien :19
+Penyakit pasien :kangker
+Alamat pasien :pauh teranja
+
+======DATA PASIEN=======
+Nama pasien :udin
+Kamar pasien :23
+Penyakit pasien :panu
+Alamat pasien :lusan
+

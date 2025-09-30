@@ -1,0 +1,43 @@
+================== DATA PENGIRIMAN JNE ==================
+No. Resi        : 1000022882
+Asal            : Yogyakarta
+Tujuan          : MALANG
+Nama Pengirim   : udin
+No HP Pengirim  : 8777223616676
+Nama Penerima   : badrul
+No HP Penerima  : 85433215580
+Jenis Kiriman   : Pengiriman freezer
+Deskripsi Barang: leptop
+Berat           : 5 kg
+Total Harga     : Rp.95000
+Status          : On Proses
+Lokasi Paket    : Pesanan di proses di lokasi sortir Yogyakarta DC
+-----------------------------------------
+No. Resi        : 1000023055
+Asal            : Yogyakarta
+Tujuan          : CILACAP
+Nama Pengirim   : asep
+No HP Pengirim  : 8234415654988
+Nama Penerima   : sutina
+No HP Penerima  : 87788135980
+Jenis Kiriman   : Pengiriman Cargo
+Deskripsi Barang: Sempak
+Berat           : 1 kg
+Total Harga     : Rp.12000
+Status          : On Proses
+Lokasi Paket    : Pesanan di proses di lokasi sortir Yogyakarta DC
+-----------------------------------------
+No. Resi        : 1000023594
+Asal            : Yogyakarta
+Tujuan          : MADIUN
+Nama Pengirim   : firdi
+No HP Pengirim  : 82282136900
+Nama Penerima   : arel
+No HP Penerima  : 82279553125
+Jenis Kiriman   : Pengiriman normal
+Deskripsi Barang: biled
+Berat           : 3 kg
+Total Harga     : Rp.30000
+Status          : On Proses
+Lokasi Paket    : Pesanan di proses di lokasi sortir Yogyakarta DC
+-----------------------------------------

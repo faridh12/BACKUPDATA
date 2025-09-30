@@ -1,0 +1,177 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #2a2a2a;
+  color: #ffffff;
+}
+
+section {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 30px;
+  background-color: #2a2a2a;
+}
+
+.hub{
+  padding-left: 80px;
+}
+
+.hub h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+
+.hub p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  
+}
+
+.emaill{
+  display: flex;
+  align-items: center;
+  
+}
+
+.telp{
+  padding-left: 60px;
+}
+
+.email,.telp{
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+  gap: 5px;
+}
+.email img{
+  width: 20px;
+  height: 20px;
+}
+.telp img{
+  width: 20px;
+  height: 20px;
+}
+
+.formlapor{
+  font-family: 'Segoe UI', Arial, sans-serif;
+  height: 1170px;
+  background-color: black;
+  padding-bottom: 20px;
+}
+
+
+.lapor{
+  max-width: 720px;
+  margin: 0 auto;
+  background: black;
+  padding: 25px;
+  border-radius: 8px;
+  padding-left: 40px;
+  background-color: black;
+
+  
+}
+
+::placeholder {
+  color: white; 
+  opacity: 1; 
+}
+select, input, textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 8px;
+  color: white;
+  border: 1px solid #ddd;
+  font-size: 12px;
+  background-color: rgb(30, 162, 162);
+}
+.individu{
+  background-color: black;
+}
+
+.individu, .ind{
+  width: 100%;
+  color: white;
+  
+}
+
+.tipe{
+  padding-top:10px;
+}
+
+.tipe,.tip{
+  width: 100%;
+  color: white;
+}
+
+.nama{
+  padding-top:10px;
+}
+.nama,.nam{
+  width: 688px;
+}
+
+.wa{
+  padding-top:10px;
+}
+.wa1{
+ 
+  display: flex;
+}
+.pilwa{
+  width: 107px;
+  
+}
+.pilwa1{
+  width: 100%;
+}
+.deskripsi{
+  padding-top:10px;
+}
+.deskripsi,.des{
+  width: 100%;
+}
+button{
+  align-items: center;
+}
+
+.kirim{
+  text-align: center;
+}
+
+button[type="submit"] {
+  padding: 12px 24px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+  
+
+button[type="submit"]:hover {
+  padding: 12px 20px;
+  background-color: rgb(30, 162, 162);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.svg{
+  padding-top: 148px;
+    
+    
+}
+  
+
+
+

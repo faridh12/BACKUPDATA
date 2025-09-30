@@ -1,0 +1,27 @@
+============================
+Daftar Barang yang Tersedia 
+============================
+Barang 1: beras
+Harga: 9000
+Kategori: sembako
+----------------------------
+Barang 2: tepung
+Harga: 10000
+Kategori: sembako
+----------------------------
+Barang 3: sabun
+Harga: 4000
+Kategori: kamar mandi
+----------------------------
+Barang 4: sampo
+Harga: 16000
+Kategori: kamar mandi
+----------------------------
+Barang 5: gayung
+Harga: 9000
+Kategori: gfddsgdgf
+----------------------------
+Barang 6: fred
+Harga: 42233
+Kategori: fsfs
+----------------------------

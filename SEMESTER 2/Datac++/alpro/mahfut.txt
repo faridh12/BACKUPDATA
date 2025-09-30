@@ -1,0 +1,5 @@
+1. Kenapa Menggunakan vektor , setau saya kita belum ada materi vektor, jadi bisa di perbaiki menggunakan logika tanpa vektor
+2. Seharus nya kodingan sudah berisi data statis ,contoh : manajemen kamar kos , kamar kos nya harus sudah ada yang berisi dengan data statis , mohon untuk di tambahkan data penyewa secara statis .
+3. Tidak ada fungsi binary search,jadi mohon di tambah fitur atau mengubah fitur menggunakan binary search agar sesuai dengan regulasi tugas proyek yang di perintahkan.
+4. Kodingan nya sedikit berantakan jadi saran dari saya lebih di rapikan lagi fungsi nya sesuai urutan  agar tidak pusing saat prsentasi dan mempermudah reviewer dalam memriksa kodingan
+5. lebih baik di buat ke fungsi kodingan yang ada di fitur utama, agar terlihat tidak berantakan

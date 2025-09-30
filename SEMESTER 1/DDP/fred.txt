@@ -1,0 +1,24 @@
+======DATA PASIEN=======
+Nama pasien :farid
+Kamar pasien :vip 2
+Penyakit pasien :kurap
+Alamat pasien :muko muko
+
+======DATA PASIEN=======
+Nama pasien :raca
+Kamar pasien :barak ekonomi
+Penyakit pasien :panu
+Alamat pasien :linggau
+
+======DATA PASIEN=======
+Nama pasien :2e2ff
+Kamar pasien :fefegwqg
+Penyakit pasien :hjjtehyhy
+Alamat pasien :fafear
+
+======DATA PASIEN=======
+Nama pasien :hthjyjyr
+Kamar pasien :jjukkit
+Penyakit pasien :jtyjrkd
+Alamat pasien :ktjfjyjy
+

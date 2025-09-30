@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #89f7fe, #66a6ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .wrapper {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    width: 360px;
+    box-shadow: 0 10px 8px rgba(0, 0, 0, 0.5);
+
+
+    text-align: center;
+    overflow: hidden;
+  }
+  
+  #form-title {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .tab-bar {
+    position: relative;
+    display: flex;
+    background: #bde5ef;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+  }
+  
+  .tab {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: 500;
+    z-index: 1;
+  }
+  
+  .indicator {
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    background: linear-gradient(90deg, #0052d4, #4364f7, #6fb1fc);
+    border-radius: 15px;
+    top: 0;
+    left: 0;
+    transition: all 0.5s ease;
+    z-index: 0;
+  }
+  
+  .tab.active {
+    color: #fff;
+  }
+  
+  .form-slider-wrapper {
+    width: 100%;
+    overflow: hidden; /* Ini kunci utama biar form sebelah gak keliatan */
+  }
+  
+  .form-slider {
+    display: flex;
+    width: 200%;
+    margin-top: 25px;
+    transition: transform 0.5s ease;
+  }
+  
+  .form {
+    width: 100%;
+    padding: 0 10px;
+    text-align: left;
+  }
+  
+  .field input {
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+    width: 100%;
+    margin-bottom: 15px;
+  }
+  
+  .field input:focus {
+    border-color: #0052d4;
+  }
+  
+  .pass-link{
+    font-size: 14px;
+    text-align: left;
+    margin-top: -12px;
+  }
+  .signup-link {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 25px;
+  }
+  
+  .pass-link a,
+  .signup-link a {
+    color: #0052d4;
+    text-decoration: none;
+  }
+  
+  .pass-link a:hover,
+  .signup-link a:hover {
+    text-decoration: underline;
+  }
+  
+  .btn-submit {
+    background: linear-gradient(90deg, #0052d4, #4364f7, #6fb1fc);
+    color: #fff;
+    border: none;
+    padding: 12px;
+    margin-top: 25px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+  }
+  
+  .btn-submit:hover {
+    background: #003c9e;
+  }
+  

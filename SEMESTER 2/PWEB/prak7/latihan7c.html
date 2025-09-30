@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Event OnClick</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .button-group {
+            margin: 20px 0;
+        }
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        hr {
+            width: 500px;
+            margin: 20px auto;
+            border: 1px solid #000;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        function warna(pilihan) {
+            alert("Anda Memilih Warna " + pilihan);
+            document.body.style.backgroundColor = pilihan;
+        }
+        
+        function toggleFan(state) {
+            const fan = document.getElementById('coolfan');
+            if (state === 'on') {
+                fan.src = 'gambar.gif';
+                fan.style.display = 'block';
+            } else {
+                fan.src = '';
+                fan.style.display = 'none';
+            }
+        }
+    </script>
+
+    <h1>Latihan Event OnClick</h1>
+    <hr>
+    <h3>Pilih warna background favorit anda.</h3>
+    
+    <div class="button-group">
+        <button onclick="warna('lightblue')">Biru</button>
+        <button onclick="warna('pink')">Pink</button>
+        <button onclick="warna('burlywood')">Coklat</button>
+        <button onclick="warna('darkgray')">Kelabu</button>
+        <button onclick="warna('peachpuff')">Oranye</button>
+        <button onclick="warna('white')">Putih</button>
+    </div>
+
+    <div>
+        <img id="coolfan" src="far.jpg" alt="Fan" width="61" height="72" style="display: block; margin: 0 auto;">
+        <br>
+        <button onclick="toggleFan('off')">Off</button>
+        <button onclick="toggleFan('on')">On</button>
+    </div>
+
+    <hr>
+</body>
+</html>

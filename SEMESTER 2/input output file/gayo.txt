@@ -1,0 +1,24 @@
+Buku ke- 1
+judul buku :
+penulis buku :andre
+penerbit buku :jordi
+tahun terbit buku :2004
+isbn buku :34355
+
+
+Buku ke- 1
+judul buku :margaretta tetta
+penulis buku :udin silalhi
+penerbit buku :jordi
+tahun terbit buku :2017
+isbn buku :23543
+
+
+Buku ke- 2
+judul buku :trembesi
+penulis buku :kolop
+penerbit buku :repper stop
+tahun terbit buku :2015
+isbn buku :23543
+
+

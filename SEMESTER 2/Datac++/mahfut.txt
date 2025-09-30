@@ -1,0 +1,29 @@
+================== DATA PENGIRIMAN JNE ==================
+No. Resi        : 1000019870
+Asal            : Yogyakarta
+Tujuan          : BREBES
+Nama Pengirim   : mahfut
+No HP Pengirim  : 98430983
+Nama Penerima   : farid
+No HP Penerima  : 29832844
+Jenis Kiriman   : Pengiriman Cargo
+Deskripsi Barang: jam
+Berat           : 3 kg
+Total Harga     : Rp.36000
+Status          : On Proses
+Lokasi Paket    : Pesanan di proses di lokasi sortir Yogyakarta DC
+-----------------------------------------
+No. Resi        : 1000019951
+Asal            : Yogyakarta
+Tujuan          : SEMARANG
+Nama Pengirim   : mahfut
+No HP Pengirim  : 204893434
+Nama Penerima   : farid
+No HP Penerima  : 23232323
+Jenis Kiriman   : Pengiriman freezer
+Deskripsi Barang: barang
+Berat           : 5 kg
+Total Harga     : Rp.65000
+Status          : On Proses
+Lokasi Paket    : Pesanan di proses di lokasi sortir Yogyakarta DC
+-----------------------------------------

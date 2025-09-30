@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fransiska Portfolio</title>
+    <link rel="stylesheet" href="chantika.css">
+</head>
+<body>
+    <header>
+        <h1>FRANSISKA PORTFOLIO</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="theme-controls">
+            <button id="darkModeToggle">Toggle Dark Mode</button>
+            <button id="randomColor">Random color</button>
+        </div>
+    </header>
+
+    <main>
+        <aside>
+            <img src="mdi farid.png" alt="Fransiska Profile Photo">
+            <h2>Fransiska Nanda. C</h2>
+            <p>Mahasiswa Program Studi Informatika, Fakultas Teknologi Industri, Universitas Ahmad Dahlan</p>
+            <button id="moreInfo">Click For More</button>
+            <div id="additionalInfo" class="hidden">
+                <p>2400018102</p>
+                <p>Yogyakarta, Indonesia</p>
+                <div class="social-links">
+                    <a href="#">GitHub</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </aside>
+
+        <article id="home">
+            <section id="about">
+                <h2>About Me</h2>
+                <p>Halo! Saya Fransiska Nanda Chanitka, seseorang yang memiliki semangat tinggi dalam belajar dan berkembang di dunia teknologi. Saya senang mencoba hal-hal baru, khususnya yang berkaitan dengan dunia digital. Di waktu luang, saya menikmati aktivitas seperti berlari. Bagi saya, hobi tersebut membantu menjaga keseimbangan antara produktivitas dan relaksasi.</p>
+            </section>
+
+            <section id="skills">
+                <h2>Skills</h2>
+                <ul class="skills-list">
+                    <li>HTML <span class="skill-bar" style="width: 65%">65%</span></li>
+                    <li>CSS <span class="skill-bar" style="width: 60%">60%</span></li>
+                    <li>WORD <span class="skill-bar" style="width: 80%">80%</span></li>
+                    <li>CANVA <span class="skill-bar" style="width: 85%">85%</span></li>
+                </ul>
+            </section>
+
+            <section id="projects">
+                <h2>Projects</h2>
+                <div class="project">
+                    <h3>Self-Learning Tracker</h3>
+                    <p>Aplikasi untuk mencatat dan mengevaluasi perkembangan belajar secara mandiri setiap hari.</p>
+                </div>
+                <div class="project">
+                    <h3>Goal Planner App</h3>
+                    <p>Aplikasi perencanaan target jangka pendek dan panjang untuk membantu fokus pada mimpi masa depan.</p>
+                </div>
+                <div class="project">
+                    <h3>Motivational Quotes App</h3>
+                    <p>Aplikasi yang menampilkan kutipan motivasi harian agar tetap semangat menjalani kegiatan.</p>
+                </div>
+                <div class="project">
+                    <h3>Study Schedule Manager</h3>
+                    <p>Aplikasi pengatur jadwal belajar agar lebih terstruktur dan efisien.</p>
+                </div>
+                <div class="project">
+                    <h3>Gratitude Journal</h3>
+                    <p>Aplikasi pencatat hal-hal positif yang dialami setiap hari untuk menjaga mindset yang sehat.</p>
+                </div>
+                <button id="loadMore">Load More Projects</button>
+            </section>
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <form>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" value="Fransiska Nanda" readonly>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" value="chantika@example.com" readonly>
+                    
+                    <label for="message">Message:</label>
+                    <textarea id="message" placeholder="Your message here..."></textarea>
+                    
+                    <button type="submit">Send Message</button>
+                </form>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Fransiska Nanda Chanitka. All rights reserved.</p>
+        <p>Last updated: 5/12/2025</p>
+        <p>Visitors: <span id="visitorCount">526</span></p>
+    </footer>
+
+    <script src="chantika.js"></script>
+</body>
+</html>
