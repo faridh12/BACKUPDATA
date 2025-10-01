@@ -7,7 +7,7 @@ class waktu {
     float detik;
 
     public:
-    waktu(int jam,int menit,float fetik):jam(jam),menit(menit),detik(detik){}
+    waktu(int jam,int menit,float detik):jam(jam),menit(menit),detik(detik){}
     friend ostream& operator <<(ostream& os,const waktu& g){
         os<<g.jam<<" jam : "<<g.menit<<" menit : "<<g.detik<<" detik \n";
         return os;
